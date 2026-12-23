@@ -2,13 +2,13 @@
 
 ## TL;DR
 
-- **23 December 2026** — clean up the lab documentation before starting virtualization.
+- **23 December 2026** — simplify the installers and documentation for one fixed machine before starting virtualization.
 - The previous README pass is merged. It introduced generic setup advice that does not belong in this single-machine lab.
 - After the cleanup, resume [Project 1 · OpenStack](https://github.com/labonsky/cloud-lab/blob/main/docs/01-openstack.md) with read-only virtualization checks.
 
 ## Prompt for the next session
 
-> Read this handover, the linked repositories, their current AGENTS.md files where present and the latest merged changes. Start with [labonsky-bootstrap](https://github.com/labonsky/labonsky-bootstrap). Compare its README with [bootstrap.sh](https://github.com/labonsky/labonsky-bootstrap/blob/main/bootstrap.sh), then check the other READMEs for the same problems.
+> Read this handover, the linked repositories, their current AGENTS.md files where present and the latest merged changes. Start with [labonsky-bootstrap](https://github.com/labonsky/labonsky-bootstrap). Compare its README with [bootstrap.sh](https://github.com/labonsky/labonsky-bootstrap/blob/main/bootstrap.sh), then review the Ethernet installer and the other repositories for the same assumptions.
 >
 > Write for me, the operator of one fixed Debian lab machine. I want a short rebuild reference. Make these edits directly and open focused PRs where needed.
 >
@@ -17,7 +17,10 @@
 > - Keep the actual manual dependencies in one short line if needed. Keep the verified install command, checksum, useful checks and specific recovery commands. Distinguish manual steps from what the script automates.
 > - Use the same names as the scripts. Prefer short bullets and copyable commands. Cut repetition, generic tips and optional detours. Keep explanations only where they clarify an operational consequence.
 > - Preserve technical KVM and nested virtualization checks in the OpenStack exercise. Those are separate from the remote console.
-> - Keep this pass to documentation. Leave script behavior, hostname guards and repository names intact. Check commands, links and checksums against current main. Report the PRs and stop before virtualization.
+> - Simplify the implementation too. Remove hostname gates and machine-selection logic from the host installers. Every full bootstrap targets the same machine. Keep explicitly requested modes such as `--fastfetch-only` limited to their stated task.
+> - In [network-fixes-could-lab](https://github.com/labonsky/network-fixes-could-lab), always include the Debian Backports kernel, matching headers and Realtek firmware for RTL8127 10 GbE support. Do not probe the hostname, PCI inventory or current driver to decide whether to install them. Let APT handle already-installed packages.
+> - Keep MAC-based naming, management DHCP, recovery and installation verification. The 10 GbE interface may only expose its MAC after reboot. That affects when to bind its name, never whether to install the driver.
+> - Test fresh and repeat runs. Refresh bootstrap’s pinned Ethernet revision and SHA-256, then update the README checksum. Keep repository names unchanged. Report the PRs and stop before virtualization.
 
 ## Repositories
 
