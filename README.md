@@ -21,10 +21,10 @@ cd ~/projects/cloud-lab && host/lab.sh check
 
 ## Repositories
 
-- [labonsky-bootstrap](https://github.com/labonsky/labonsky-bootstrap) — host setup, Fish, tools and boot settings.
+- [bootstrap-cloud-lab](https://github.com/labonsky/bootstrap-cloud-lab) — host setup, Fish, tools and boot settings.
 - [fancontrol-cloud-lab](https://github.com/labonsky/fancontrol-cloud-lab) — sensors, DKMS and kernel headers.
 - [nvidia-cloud-lab](https://github.com/labonsky/nvidia-cloud-lab) — headless NVIDIA driver and CUDA Toolkit.
-- [network-fixes-could-lab](https://github.com/labonsky/network-fixes-could-lab) — MAC naming, 10 GbE support and recovery.
+- [network-fixes-cloud-lab](https://github.com/labonsky/network-fixes-cloud-lab) — MAC naming, 10 GbE support and recovery.
 - [cloud-lab](https://github.com/labonsky/cloud-lab) — OpenStack, operations, bare metal, then Kubernetes.
 - [handover-cloud-lab](https://github.com/labonsky/handover-cloud-lab) — replace this handover each session. Git retains prior versions.
 
