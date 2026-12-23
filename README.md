@@ -24,7 +24,8 @@
 
 ## Repositories
 
-- [labonsky-bootstrap](https://github.com/labonsky/labonsky-bootstrap) — host setup, shell, tools, GPU software and boot settings.
+- [labonsky-bootstrap](https://github.com/labonsky/labonsky-bootstrap) — host setup, shell, tools and boot settings. Run each hardware installer as `<repository>-setup.sh` and pin its commit and SHA-256 in `bootstrap.sh`.
+- [nvidia-cloud-lab](https://github.com/labonsky/nvidia-cloud-lab) — headless NVIDIA driver, CUDA Toolkit, verification and recovery.
 - [network-fixes-could-lab](https://github.com/labonsky/network-fixes-could-lab) — Ethernet naming, driver and recovery.
 - [fancontrol-cloud-lab](https://github.com/labonsky/fancontrol-cloud-lab) — sensor setup and on-site fan checks. Defer sustained GPU work until cooling is verified.
 - [cloud-lab](https://github.com/labonsky/cloud-lab) — OpenStack, Operations, Bare metal and Kubernetes, in order.
