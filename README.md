@@ -2,7 +2,6 @@
 
 ## Next session · Astra · 25 December 2026
 
-- **FW13 first.** A client-side SSH rule was proposed to run `exec ~/.local/bin/zellij attach --create lab` for shell sessions. Installation and live behavior are unconfirmed. Verify that detaching and reconnecting via Tailscale SSH returns to the same pane. Keep remote commands, SFTP and tunnels unaffected.
 - **[Project 1 · OpenStack](https://github.com/labonsky/cloud-lab/blob/main/docs/01-openstack.md).** Host virtualization checks are pending. No deployment has been reported.
 - Start with read-only checks. In Zellij, run `bash`, then `cd ~/projects/cloud-lab && host/lab.sh check` as the regular user. Review failures before installing anything.
 - After adding the user to `libvirt`, start a fresh login and a new Zellij session. Reattaching to an existing session can retain the old groups. Verify with `id -nG` and rerun the checks.
@@ -10,6 +9,7 @@
 
 ## Verified host baseline
 
+- The user verified automatic Zellij attachment and reattachment over Tailscale SSH from FW13.
 - Debian 13 passed [check-cloud-lab](https://github.com/labonsky/check-cloud-lab) before and after reboot. **98 passed, 0 warnings, 0 failures.**
 - Both RTX 5090s showed persistence enabled and 400 W each. The service successfully requested 180–2400 MHz. Clock behavior under load remains unmeasured.
 - Enabled Debian contrib, updated the Fish loader for CUDA and Micro, copied the original Bash login-shell backup to the current location and added the Fastfetch Bond row.
