@@ -1,23 +1,17 @@
 # handover-cloud-lab
 
-## Current state
+## Next session · Astra · 25 December 2026
 
-- **23 December 2026** — the single-machine bootstrap and all three named installers are merged.
-- Offline checks passed. A full rebuild on the lab host remains unverified.
-- Fan speed control still needs on-site testing. Defer sustained GPU work.
-- Virtualization checks are pending. No projects are deployed.
+- Review [fancontrol-cloud-lab](https://github.com/labonsky/fancontrol-cloud-lab) before resuming Project 1.
+- Start with [merged PR #7](https://github.com/labonsky/fancontrol-cloud-lab/pull/7). Compare the README, installer and [backup](https://github.com/labonsky/fancontrol-cloud-lab/tree/main/coolercontrol).
+- Check consistency, public-repository hygiene and the untested restore instructions. Include rollback in the review.
+- Check whether [bootstrap PR #17](https://github.com/labonsky/bootstrap-cloud-lab/pull/17) correctly references the installer from [fan PR #6](https://github.com/labonsky/fancontrol-cloud-lab/pull/6).
+- Review only. Report confirmed issues with file links, impact and minimal fixes. List unverified items separately.
+- Stop before making changes, running a restore, merging PRs or starting virtualization.
 
-## Next session
+## Later
 
-- Start [Project 1 · OpenStack](https://github.com/labonsky/cloud-lab/blob/main/docs/01-openstack.md) with read-only checks on the Debian host.
-- Check KVM, nested AMD virtualization, memory, libvirt, SSH keys and subnet availability.
-- Run the following in Bash from the existing checkout. Missing prerequisites may produce `FAIL`.
-
-```bash
-cd ~/projects/cloud-lab && host/lab.sh check
-```
-
-- Report failures before installing packages, changing groups or creating VMs.
+- Resume [Project 1 · OpenStack](https://github.com/labonsky/cloud-lab/blob/main/docs/01-openstack.md) with read-only virtualization checks.
 
 ## Repositories
 
